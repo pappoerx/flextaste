@@ -1,0 +1,71 @@
+[
+  {
+    "id": "FT-1786326748639-699",
+    "userId": "user1",
+    "kitchenName": "Ama's Jollof House",
+    "kitchenImage": "https://images.unsplash.com/photo-1543353071-087092ec393a?auto=format&fit=crop&w=800&q=85",
+    "items": [
+      {
+        "mealId": "ama-s-jollof-house-0",
+        "name": "Party Jollof",
+        "price": 45,
+        "quantity": 1
+      }
+    ],
+    "subtotal": 45,
+    "deliveryFee": 7,
+    "total": 52,
+    "address": "East Legon, Accra",
+    "phone": "024 000 0000",
+    "paymentMethod": "MTN Mobile Money",
+    "status": "placed",
+    "createdAt": "2026-08-10T01:52:28.639382",
+    "etaMinutes": 25
+  },
+  {
+    "id": "FT-1786326571660-311",
+    "userId": "user1",
+    "kitchenName": "Accra Banku & Tilapia",
+    "kitchenImage": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=85",
+    "items": [
+      {
+        "mealId": "accra-banku-tilapia-0",
+        "name": "Banku & Tilapia",
+        "price": 70,
+        "quantity": 1
+      }
+    ],
+    "subtotal": 70,
+    "deliveryFee": 0,
+    "total": 70,
+    "address": "East Legon, Accra",
+    "phone": "024 000 0000",
+    "paymentMethod": "Vodafone Cash",
+    "status": "placed",
+    "createdAt": "2026-08-10T01:49:31.661430",
+    "etaMinutes": 30
+  },
+  {
+    "id": "FT-1786324734692-635",
+    "userId": "user1",
+    "kitchenName": "Ama's Jollof House",
+    "kitchenImage": "https://images.unsplash.com/photo-1543353071-087092ec393a?auto=format&fit=crop&w=800&q=85",
+    "items": [
+      {
+        "mealId": "ama-s-jollof-house-0",
+        "name": "Party Jollof",
+        "price": 45,
+        "quantity": 1
+      }
+    ],
+    "subtotal": 45,
+    "deliveryFee": 7,
+    "total": 52,
+    "address": "East Legon, Accra",
+    "phone": "0500844496",
+    "paymentMethod": "Vodafone Cash",
+    "status": "placed",
+    "createdAt": "2026-08-10T01:18:54.695076",
+    "etaMinutes": 25
+  }
+]

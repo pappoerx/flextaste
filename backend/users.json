@@ -1,0 +1,37 @@
+[
+  {
+    "id": "admin",
+    "name": "Admin User",
+    "email": "admin@flextaste.com",
+    "password": "admin123",
+    "role": "admin"
+  },
+  {
+    "id": "user1",
+    "name": "Rex Pappoe",
+    "email": "rex@flextaste.com",
+    "password": "rex123",
+    "role": "user"
+  },
+  {
+    "id": "user2",
+    "name": "Abena Serwaa",
+    "email": "abena@flextaste.com",
+    "password": "abena123",
+    "role": "user"
+  },
+  {
+    "id": "user3",
+    "name": "Nana Yaa",
+    "email": "nana@flextaste.com",
+    "password": "nana123",
+    "role": "user"
+  },
+  {
+    "id": "user4",
+    "name": "Esi Boateng",
+    "email": "esi@flextaste.com",
+    "password": "esi123",
+    "role": "user"
+  }
+]
